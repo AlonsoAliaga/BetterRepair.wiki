@@ -1,4 +1,3 @@
-# Items
 ## Old scrolls
 ### Description:
 These scrolls contains weird items which are revealed when dusted off by right-clicking.
