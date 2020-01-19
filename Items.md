@@ -1,11 +1,11 @@
 ## Old scrolls
 ### Description:
-These scrolls contains weird items which are revealed when dusted off by right-clicking.
+These scrolls contains weird items which are revealed when dusted off by right-clicking.\
+Actual chances to drop scroll of restoration or restorer crystal in that order are:
 ### Types:
 There are 4 types of Old scrolls: **Common**, **Rare**, **Epic** and **Legendary**.\
 All Old scrolls have a chance to drop **Scroll of restoration** or **Restorer Crystal**.\
 \
-Actual chances to drop scroll of restoration or restorer crystal in that order are:\
 - **Common:** 97/3
 - **Rare:** 95/5
 - **Epic:** 92/8
