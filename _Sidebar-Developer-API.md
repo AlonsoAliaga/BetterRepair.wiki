@@ -1,5 +1,5 @@
 ## Features
-+ [Items[(https://github.com/AlonsoAliaga/BetterRepair/Items)
++ [Items](https://github.com/AlonsoAliaga/BetterRepair/Items)
 ## Developer API
 + [Home](https://github.com/AlonsoAliaga/BetterRepair/wiki)
 + [API](https://github.com/AlonsoAliaga/BetterRepair/wiki/API)
