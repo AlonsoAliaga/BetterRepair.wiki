@@ -44,9 +44,12 @@ You can obtain Mystery dust using the command `/betterrepair give mysterydust [P
 ## Efficiency dust
 <img align="center" width="70%" height="70%" src="https://i.gyazo.com/b6e2233b22475612db16114803b95599.png"></img>
 ### Description
+This dust is used to increase restoration percentage for Scrolls of restoration.
 ### How to obtain one?
+You can obtain Efficiency dust using the command `/betterrepair give efficiencydust [Player]`, find them when examining **Mystery dust** or you can purchase them in the plugin GUI using the command `/betterrepair` if option is enabled.
 ## Security dust
 <img align="center" width="70%" height="70%" src="https://i.gyazo.com/9c34f2d6629ef8b680fab84526184d94.png"></img>
 ### Description
+This dust is used to decrease fail rate for Scrolls of restoration.
 ### How to obtain one?
-***
+You can obtain Security dust using the command `/betterrepair give securitydust [Player]`, find them when examining **Mystery dust** or you can purchase them in the plugin GUI using the command `/betterrepair` if option is enabled.
