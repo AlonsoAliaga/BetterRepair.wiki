@@ -1,6 +1,6 @@
 # BetterRepairAPI
 BetterRepairAPI can be used to create different items manually and make checks easily.
-# `com.alonsoaliaga.betterrepair.api.BetterRepairAPI`
+## `com.alonsoaliaga.betterrepair.api.BetterRepairAPI`
 ### Available methods
 ### `ItemStack createScrollOfRestoration`
 + Creates Scrolls of restoration using different paramenters.
