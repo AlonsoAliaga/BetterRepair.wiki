@@ -1,5 +1,5 @@
 + [Home](https://github.com/AlonsoAliaga/BetterRepair/wiki)
-* [Resource](https://www.spigotmc.org/resources/x/)
++ [Resource](https://www.spigotmc.org/resources/74569/)
 ## Features
 + [Items](https://github.com/AlonsoAliaga/BetterRepair/wiki/Items)
 ## Developer API
